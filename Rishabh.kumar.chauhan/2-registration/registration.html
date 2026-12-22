@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Student Registration</title>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+  <p><label>Name: <input type="text" name="name" required></label></p>
+  <p><label>Email: <input type="email" name="email" required></label></p>
+  <p><label>Phone: <input type="tel" name="phone" pattern="[0-9]{10}" title="Enter 10 digits" required></label></p>
+  <p><label>Date of birth: <input type="date" name="dob" required></label></p>
+  <p>Gender:
+    <label><input type="radio" name="gender" value="male" required> Male</label>
+    <label><input type="radio" name="gender" value="female"> Female</label>
+    <label><input type="radio" name="gender" value="other"> Other</label>
+  </p>
+  <p><label>Course:
+    <select name="course" required>
+      <option value="">Select a course</option>
+      <option>BCA</option><option>B.Sc Computer Science</option><option>B.Tech</option>
+    </select></label></p>
+  <button type="submit">Submit</button>
+</form>
+<h2>Registered Students</h2>
+<table border="1" cellpadding="8" cellspacing="0">
+  <tr><th>Name</th><th>Roll Number</th><th>Course</th></tr>
+  <tr><td>Aarav Sharma</td><td>101</td><td>BCA</td></tr>
+  <tr><td>Priya Verma</td><td>102</td><td>B.Sc Computer Science</td></tr>
+  <tr><td>Rohan Sahu</td><td>103</td><td>B.Tech</td></tr>
+</table>
+</body>
+</html>
